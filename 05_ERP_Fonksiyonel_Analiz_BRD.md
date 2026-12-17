@@ -62,11 +62,15 @@ $$\text{Kalite Red Oranı} = \frac{\sum \text{KaliteRedMiktari}}{\sum \text{Gele
 * **Tam Teslimat (`TamMi`):** Eksik teslimat miktarı $= 0$ (Sevk miktarı $=$ Sipariş miktarı) ise `1`, aksi halde `0`.
 * **OTIF (On-Time In-Full) Durumu:** Bir müşteri siparişinin OTIF sayılabilmesi için hem zamanında hem de eksiksiz sevk edilmesi gerekir:
 
-$$\text{OTIF\_Durumu} = \begin{cases} 1, & \text{eğer } \text{ZamanindaMi} = 1 \text{ ve } \text{TamMi} = 1 \\ 0, & \text{diğer durumlarda} \end{cases}$$
+$$
+\text{OTIF\_Durumu} = \begin{cases} 1, & \text{eğer } \text{ZamanindaMi} = 1 \text{ ve } \text{TamMi} = 1 \\ 0, & \text{diğer durumlarda} \end{cases}
+$$
 
 * **OTIF Oranı (%):**
 
-$$\text{OTIF Oranı} = \frac{\text{OTIF\_Durumu} = 1 \text{ Olan Sevkiyat Sayısı}}{\text{Toplam Tamamlanmış Sevkiyat Sayısı}} \times 100$$
+$$
+\text{OTIF Oranı} = \frac{\text{OTIF\_Durumu} = 1 \text{ Olan Sevkiyat Sayısı}}{\text{Toplam Tamamlanmış Sevkiyat Sayısı}} \times 100
+$$
 
 * **Ort. Depo Toplama Süresi (Saat):** Müşteri satış siparişinin depo ekibinin ekranına düşmesinden, ürünlerin raflardan toplanıp paketlenerek sevkiyat rampasına hazır bırakılmasına kadar geçen ortalama süredir (`AVERAGE(ToplamaSuresiSaat)`).
 
